@@ -1,0 +1,68 @@
+body{
+    margin:0px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+header{
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.annoucement{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+}
+.annoucement ul{
+    list-style: square;
+}
+.departments{
+    background-color: #e8f0fe;
+    padding: 20px;
+    margin: 20px;
+}
+.dept-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.dept-card{
+    background-color: lightgreen;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.admission{
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+}
+form{
+    max-width: 400px;
+}
+label{
+    display: block;
+    margin-top: 10px;
+}
+input,select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+button{
+    margin-top: 15px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+.footer{
+     background-color: #003366;
+     color: white;
+     padding: 10px;
+     text-align: center;
+}
